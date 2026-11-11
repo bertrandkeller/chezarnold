@@ -772,3 +772,6 @@ concerts:
   - concertdate: '2027-03-25'
     lien: 'https://la-kanope.fr/'
     lieu: 'Théâtre La Kanopé, Lagord'
+  - concertdate: '2026-12-19'
+    lien: ''
+    lieu: 'Marché de Noël, Arçais'
